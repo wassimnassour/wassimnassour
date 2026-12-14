@@ -1,14 +1,21 @@
 
-👋 Hello
+## Hi, I'm Wassim 👋
 
- I am a Fullstack Engineer using React,Java , Go, and Node.js, with a strong passion for the world of technology. Currently, I am employed as a Front-End Developer at Maltem,I am dedicated to crafting clean and maintainable code, following the latest industry best practices in web development. Feel free to download my [Resume](https://docs.google.com/document/d/1yPVQfaxMkXqPNVjwvSNAPk3mVgfZ0vvFr2d_qZoyS9c/edit), as I am currently open to new career opportunities
+I'm a Full-Stack Software Engineer with 6+ years of experience building scalable web applications and backend services.
 
+**Core stack:** Java, Spring Boot, React, TypeScript, Node.js and PostgreSQL.
 
-In my downtime, I enjoy reading about tech, or watching some tutorials in addition I write articles in my [blog](https://www.wnassour.com/blog) .
+**Engineering interests:**
+- Distributed systems and microservices
+- Database transactions and concurrency
+- Event-driven architecture
+- API design and payment idempotency
+- Software architecture and automated testing
+- Performance optimization and CI/CD
 
-The best way to contact me for a quick question is on my [Twitter profile.](https://twitter.com/wassimnassour)
+Currently building financial applications and delivering end-to-end software solutions.
 
-![Wassim github stats](https://github-readme-stats.vercel.app/api?username=wassimnassour&count_private=true&show_icons=true)
+[Portfolio](https://wassimnassour.com/) | [LinkedIn](https://www.linkedin.com/in/wassim-nassour/)
 
 <h3>Connect with me:</h3>
 <p>
